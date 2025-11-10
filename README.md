@@ -60,3 +60,10 @@ The model achieves an overall **mAP50 of 74.30%** and an average precision of **
 This project demonstrates the feasibility of using modern object detection models like YOLOv8 to assist dental professionals with early and accurate diagnosis of cavities and PA lesions. By combining AI with dentistry, we aim to make dental care more efficient, accessible, and reliable for all.
 
 **Made with 🦷 + 🤖 + ❤️**
+
+**Author**
+- Nikhil Patel (https://github.com/Nikhilgurjarji)
+
+- If you have any questions or need further assistance, feel free to contact us at nikhilpatel2505@gmail.com
+
+---
